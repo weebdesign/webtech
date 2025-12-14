@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- google font -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" 
+rel="stylesheet"> -->
+<!-- google font -->
+
+    <title>text</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+          background-color: grey;
+        }
+        li{
+            list-style: none;
+          margin: 15px 0;
+        }
+        .container{
+            background-color: gray;
+            width: 100%;
+        }
+          .black{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: black;
+
+        }
+        .white{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: white;
+
+        }
+          .blue{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: blue;
+
+        }
+          .yellow{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: yellow;
+
+        }
+          .red{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: red;
+
+        }
+          .orange{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: orange;
+
+        }
+        
+
+        .nav_parent{
+              width: 100%;
+            background-color:indigo;
+
+        }
+        .nav{
+            display: flex;
+            justify-content: space-between;
+            width: 40%;
+            /* background-color:gray; */
+            margin: 0 auto;
+        }
+        #textarea{
+            font-size: 25px;
+            color: black;
+            background-color:#f9f9f9;
+            margin: 50px;
+            font-family: "Roboto Slab", serif;
+          
+
+        }
+    </style>
+</head>
+<body>
+    <div class="nav_parent">
+    <div class="nav">
+        <li class="black"><a href=""></a></li>
+        <li class="white"><a href=""></a></li>
+          <li class="blue"><a href=""></a></li>
+            <li class="yellow"><a href=""></a></li>
+              <li class="red"><a href=""></a></li>
+               <li class="orange"><a href=""></a></li>
+    </div>
+    </div>
+   
+  <div class="container">
+      <textarea name="" id="textarea"></textarea>
+  </div>
+
+
+  <script> 
+
+
+
+  
+
+
+
+
+
+let container= document.querySelector("#textarea");        //white
+
+let white= document.querySelector(".white"); 
+white.onclick= function mk(){
+  container.style.backgroundColor="#01122a";
+     container.style.color="white";
+
+let black= document.querySelector(".black"); 
+     black.onclick= function mk(){
+  container.style.backgroundColor="#f9f9f9";
+     container.style.color="black";
+
+let blue= document.querySelector(".blue"); 
+          blue.onclick= function mk(){
+  container.style.backgroundColor="#0d0420";
+     container.style.color="blue";
+
+
+let yellow= document.querySelector(".yellow");
+          yellow.onclick= function mk(){
+  container.style.backgroundColor="#01141a";
+     container.style.color="yellow";
+
+
+let red= document.querySelector(".red");  
+             red.onclick= function mk(){
+  container.style.backgroundColor="#04141a";
+     container.style.color="red";
+
+
+     let orange= document.querySelector(".orange");  
+            orange.onclick= function mk(){
+  container.style.backgroundColor="#01141a";
+     container.style.color="orange";
+   
+   
+   
+   
+     
+   
+    
+}
+}
+}
+
+}
+}
+}
+
+
+  </script>
+
+    
+</body>
+
+</html>

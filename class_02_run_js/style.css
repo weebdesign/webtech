@@ -1,0 +1,129 @@
+   
+
+
+
+/* 
+body{
+    background-color:grey;
+ 
+} */
+.nav{
+    display: flex; 
+    justify-content:space-around;
+    width:90%;
+    margin:0 auto;
+    padding: 20px 0;
+    background-color: rgb(1, 1, 90);
+/* background-color: rgb(4, 67, 67); */
+
+
+   
+
+}
+.nav .logo{
+    width: 60%;
+    padding: 0 20px ;
+}
+.nav .logo img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: blue;
+    box-shadow: 1px ;
+}
+.nav .menu{
+    /* width: 40%; */
+   margin-top: 15px;
+  display: flex;
+
+   
+}
+.nav .menu li{
+     margin-left: 18px;
+      margin-right: 18px;
+
+}
+.nav li{
+    list-style: none;
+   
+}
+.nav li a{
+   text-decoration: none;
+    /* background-color: antiquewhite; */
+
+}
+.nav li a i{
+    font-size: 30px;
+    /* font-style:italic; */
+    padding: 10px 10px;
+    border-radius: 50%;
+      background-color:#f1f1f1;
+    color: black;
+}
+.container{
+   background: indigo;
+   width: 90%;
+/*   height: 100vh;*/
+   margin-left: 05%;
+	padding-top: 30px;
+	padding-bottom: 300px
+}
+.container_box{
+    width: 40%;
+    margin: 0 auto;
+  
+}
+h1{
+    padding-top: 40px;
+    font-size: 40px;
+   
+
+    
+}
+ol li{
+    font-size: 30px;
+    font-weight: 900;
+   margin: 50px 0; 
+   background-color: yellow;
+   padding: 0 50px;
+   /* border-radius:5px;
+   box-shadow:1px 1px 1px 1px white; */
+   transition:.5s;
+ }
+.sub_li{
+  font-size: 30px;
+    font-weight: 900;
+   margin: 50px 0; 
+     background-color: rgba(1, 1, 30);
+   padding: 10px 50px;
+   color:orange;
+   transition: 0.6s;
+	opacity: 0;
+	display:none;
+    border-radius:5px;
+    transition:1s;
+
+}
+.sub_li:hover{
+	background-color: green;
+    color:orange;
+}
+ol li:hover .sub_li{
+	display: block;
+	opacity: 1;
+}
+ .btn{
+    margin-left: 120%;
+    padding: 10% 20px;
+    margin-bottom: 10px;
+ }
+ ol li:hover {
+    background-color: rgba(1, 1, 75);
+	 padding-bottom: 10px;
+	  padding-top: 10px;
+border-radius: 13px;
+    color: white;
+ }
+.li_bg{
+    background: green;
+}
